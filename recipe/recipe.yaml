@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: pycfit
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pycfit/pycfit-${{ version }}.tar.gz
-  sha256: 569f77ab3de7d25e6505ccfa8e07fdb6c9ec790e6eb93802c78d5b3ca43d357d
+  sha256: 1ee219490ac85920c28d90d59e1752f470169a2d72a12d25b91c6f1d4967ff54
 
 build:
   number: 0
